@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>特休管家 — 隱私權政策（Privacy Policy）</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #151C18;
+      --muted: #55615B;
+      --primary: #1B5E4A;
+      --primary-soft: #D6EFE5;
+      --border: #DAD4C8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1411;
+        --surface: #15201B;
+        --ink: #ECEFEA;
+        --muted: #A7B5AD;
+        --primary: #6EE7B7;
+        --primary-soft: #134B3A;
+        --border: #2E3D36;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 19px;
+      color: var(--primary);
+    }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: var(--primary-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+    a { color: var(--primary); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">特休管家 · Leave Tracker</span>
+    <h1>隱私權政策（Privacy Policy）</h1>
+    <div class="meta">
+      最後更新日期：2026 年 11 月 28 日 ｜ 應用程式套件名稱：<code>com.aistudio.leavetracker.kmpqrz</code>
+    </div>
+
+    <p>
+      感謝您使用「特休管家」（以下稱「本應用程式」）。我們重視您的個人隱私與資料安全，本隱私權政策說明本應用程式如何蒐集、儲存、使用及保護您的資料，以及您對個人資料所享有的權利。
+    </p>
+
+    <h2>一、我們蒐集的資料類型與用途</h2>
+    <ul>
+      <li>
+        <strong>Google 帳號身分驗證資訊：</strong>
+        當您選擇使用「Google 帳號登入」功能時，本應用程式會透過 Android Credential Manager 與 Firebase Authentication 取得您的基本帳號識別資訊（例如使用者 UID、電子郵件地址與顯示名稱），僅用於識別您的個人帳戶與保護雲端資料存取權限。
+      </li>
+      <li>
+        <strong>使用者自行輸入之特休設定與請假紀錄：</strong>
+        包含您手動輸入或透過 CSV／JSON 匯入的到職日期、每日工時設定、請假日期、起訖時間、假別、時數與備註。這些資料僅用於在應用程式內進行週年制／曆年制特休試算與逐年紀錄管理。
+      </li>
+      <li>
+        <strong>外觀與應用程式偏好設定：</strong>
+        例如淺色／深色／跟隨系統主題選擇與資料儲存模式設定，僅儲存於您的裝置本機偏好設定中。
+      </li>
+    </ul>
+
+    <h2>二、資料儲存位置與雲端同步</h2>
+    <div class="callout">
+      本應用程式提供彈性儲存模式，您可於「設定」中自由選擇「雲端同步」或「本機儲存」。
+    </div>
+    <ul>
+      <li>
+        <strong>雲端同步（Firebase Cloud Firestore）：</strong>
+        當您登入 Google 帳號並選用雲端模式時，您的特休參數與請假紀錄將透過 HTTPS／TLS 加密傳輸並儲存於 Google Firebase Cloud Firestore，且受嚴格的資料庫安全規則保護，僅限您本人登入之帳號讀寫。
+      </li>
+      <li>
+        <strong>本機儲存：</strong>
+        當您選用本機儲存模式時，您的請假紀錄與設定僅儲存於您的行動裝置內部儲存空間，不會自動上傳至雲端資料庫。
+      </li>
+      <li>
+        <strong>手動備份與匯入／匯出（CSV 與 JSON）：</strong>
+        本應用程式使用 Android 系統內建檔案選擇器（Storage Access Framework, SAF），僅在您主動點擊匯入、匯出或備份還原時，存取您明確選取的單一檔案（可位於本機或您的 Google 雲端硬碟）。本應用程式不會要求廣泛的裝置儲存空間讀取權限。
+      </li>
+    </ul>
+
+    <h2>三、第三方服務與網路連線</h2>
+    <ul>
+      <li>
+        <strong>Google Firebase（Authentication / Cloud Firestore）：</strong>
+        用於提供安全的 Google 帳號登入與跨裝置資料同步。相關資料處理受 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隱私權政策</a> 規範。
+      </li>
+      <li>
+        <strong>公開國定假日資料查詢：</strong>
+        當您使用「各國假日」功能時，本應用程式會向公開假日資訊服務（如台灣政府開放資料來源與 Nager.Date Public Holiday API）發送國家代碼與年份查詢請求，該查詢不包含任何個人身分或請假資料。
+      </li>
+      <li>
+        <strong>無廣告與無跨 App 追蹤：</strong>
+        本應用程式不含第三方廣告 SDK，絕不會將您的個人資料販售、出租或分享予廣告商或資料仲介機構。
+      </li>
+    </ul>
+
+    <h2>四、資料保存期間與刪除權利</h2>
+    <p>您可以隨時行使以下資料控制權：</p>
+    <ul>
+      <li>於本應用程式內直接編輯或刪除任一筆請假紀錄，變更將即時同步至目前選用的儲存位置。</li>
+      <li>隨時於設定中匯出您的 CSV 或 JSON 備份檔案，並可清除本機應用程式資料或解除安裝應用程式。</li>
+      <li>若您希望永久刪除儲存在雲端（Firebase Authentication 與 Firestore）中的帳號與所有同步紀錄，請透過下方聯絡信箱來信並註明您登入使用之電子郵件地址，我們將於收到確認後 7 個工作天內完成刪除。</li>
+    </ul>
+
+    <h2>五、兒童隱私</h2>
+    <p>
+      本應用程式主要面向職場工作人士，並非專為未滿 13 歲之兒童設計，我們不會刻意蒐集兒童的個人資料。
+    </p>
+
+    <h2>六、隱私權政策修訂</h2>
+    <p>
+      本政策可能因應功能更新或法令規定適時修訂，修訂後的版本將公布於本網頁並更新頁首的「最後更新日期」。
+    </p>
+
+    <h2>七、聯絡我們</h2>
+    <p>
+      若您對本隱私權政策或個人資料刪除申請有任何疑問，請聯繫開發者信箱：
+      <a href="mailto:shomores@gmail.com">shomores@gmail.com</a>
+    </p>
+
+    <hr />
+
+    <h2>English Summary</h2>
+    <p>
+      <strong>Leave Tracker (特休管家)</strong> respects your privacy. The app uses Google Sign-In (via Android Credential Manager and Firebase Authentication) solely to authenticate your account when you choose cloud synchronization via Firebase Cloud Firestore. Your hire date, work-hour preferences, and leave records are used exclusively to calculate dual-track annual leave balances and display your yearly leave history. You may switch to local-only storage at any time, and CSV/JSON import, export, and backup operations use Android's zero-permission Storage Access Framework (SAF) only for files you explicitly select. Public holiday lookups send only country codes and years without personal data. We do not display ads, sell data, or share personal information with third-party advertisers. To request permanent deletion of your cloud account and synced data, email <a href="mailto:shomores@gmail.com">shomores@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 特休管家（Leave Tracker）. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
